@@ -1,0 +1,297 @@
+/* 권한 관리 페이지 스타일 */
+.permission-page {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background: #F5F5F5;
+  font-family: 'Pretendard', sans-serif;
+  padding: 0;
+}
+
+/* 헤더 스타일 제거 - Layout 컴포넌트에서 처리 */
+
+/* 탭 네비게이션 */
+.tab-navigation {
+  position: relative;
+  left: 0;
+  right: 0;
+  top: 0;
+  margin: 20px 30px;
+  display: flex;
+  gap: 30px;
+  border-bottom: 1px solid #DDDDDD;
+}
+
+.tab {
+  padding: 12px 0;
+  font-family: 'Pretendard';
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 19px;
+  color: #666666;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.tab.active {
+  color: #2A2828;
+  border-bottom-color: #FFDD44;
+}
+
+/* 검색 섹션 */
+.search-section {
+  position: relative;
+  left: 0;
+  right: 0;
+  margin: 20px 30px;
+}
+
+.search-container {
+  position: relative;
+  max-width: 400px;
+}
+
+.search-input {
+  width: 100%;
+  height: 42px;
+  padding: 0 50px 0 17px;
+  background: #FFFFFF;
+  border: 1px solid #DDDDDD;
+  border-radius: 25px;
+  font-family: 'Pretendard';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 17px;
+  color: #757575;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.search-input:focus {
+  border-color: #FFDD44;
+}
+
+.search-icon {
+  position: absolute;
+  right: 17px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 16px;
+  color: #888888;
+}
+
+/* 권한 섹션 */
+.permissions-section {
+  position: relative;
+  left: 0;
+  right: 0;
+  margin: 20px 30px;
+  padding-bottom: 30px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.section-title {
+  font-family: 'Pretendard';
+  font-style: normal;
+  font-weight: 800;
+  font-size: 20px;
+  line-height: 24px;
+  color: #1C0F0F;
+  margin: 0;
+}
+
+.clear-button {
+  background: none;
+  border: none;
+  font-family: 'Pretendard';
+  font-style: normal;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 17px;
+  color: #666666;
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.clear-button:hover {
+  background-color: #F0F0F0;
+}
+
+/* 권한 목록 */
+.permissions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.permission-item {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  background: #FFFFFF;
+  border: 1px solid #DDDDDD;
+  border-radius: 12px;
+  transition: all 0.2s ease;
+}
+
+.permission-item:hover {
+  border-color: #FFDD44;
+  box-shadow: 0 2px 8px rgba(255, 221, 68, 0.1);
+}
+
+.permission-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 16px;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+}
+
+.permission-content {
+  flex: 1;
+  margin-right: 20px;
+}
+
+.permission-name {
+  font-family: 'Pretendard';
+  font-style: normal;
+  font-weight: 800;
+  font-size: 16px;
+  line-height: 19px;
+  color: #1C0F0F;
+  margin: 0 0 8px 0;
+}
+
+.permission-description {
+  font-family: 'Pretendard';
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 17px;
+  color: #666666;
+  margin: 0;
+}
+
+/* 토글 스위치 */
+.permission-toggle {
+  display: flex;
+  align-items: center;
+}
+
+.toggle-switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 24px;
+}
+
+.toggle-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.toggle-slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #CCCCCC;
+  transition: 0.3s;
+  border-radius: 24px;
+}
+
+.toggle-slider:before {
+  position: absolute;
+  content: "";
+  height: 18px;
+  width: 18px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  transition: 0.3s;
+  border-radius: 50%;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.toggle-switch input:checked + .toggle-slider {
+  background-color: #FFDD44;
+}
+
+.toggle-switch input:checked + .toggle-slider:before {
+  transform: translateX(26px);
+}
+
+/* 반응형 디자인 */
+@media (max-width: 768px) {
+  .permission-page {
+    padding: 0;
+  }
+  
+  .tab-navigation {
+    margin: 20px 16px;
+  }
+  
+  .search-section {
+    margin: 20px 16px;
+  }
+  
+  .permissions-section {
+    margin: 20px 16px;
+  }
+  
+  .permission-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  
+  .permission-content {
+    margin-right: 0;
+  }
+  
+  .permission-toggle {
+    align-self: flex-end;
+  }
+  
+  .search-container {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .permission-item {
+    padding: 16px;
+  }
+  
+  .permission-name {
+    font-size: 14px;
+  }
+  
+  .permission-description {
+    font-size: 12px;
+  }
+  
+  .section-title {
+    font-size: 18px;
+  }
+}

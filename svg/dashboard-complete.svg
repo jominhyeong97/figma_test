@@ -1,0 +1,295 @@
+<svg width="1920" height="1024" viewBox="0 0 1920 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- 그라데이션 정의 -->
+    <linearGradient id="sidebarGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#2A2828;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1F1D1D;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="cardGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FAFAFA;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="buttonGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#2A2828;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1F1D1D;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- 패턴 정의 -->
+    <pattern id="gridPattern" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#DDDDDD" stroke-width="0.5" opacity="0.3"/>
+    </pattern>
+    
+    <!-- 필터 정의 -->
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#000000" flood-opacity="0.1"/>
+    </filter>
+    
+    <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000000" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  
+  <!-- 전체 배경 -->
+  <rect width="1920" height="1024" fill="#F5F5F5"/>
+  
+  <!-- 사이드바 -->
+  <rect x="0" y="0" width="280" height="1024" fill="url(#sidebarGradient)"/>
+  
+  <!-- 사이드바 로고 영역 -->
+  <rect x="20" y="20" width="20" height="20" rx="4" fill="#FFDD44"/>
+  <text x="50" y="35" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF">Orbit 워크스페이스</text>
+  <text x="50" y="50" font-family="Segoe UI, sans-serif" font-size="16" fill="#FFFFFF">▼</text>
+  <text x="20" y="85" font-family="Segoe UI, sans-serif" font-size="10" fill="#888888">copyright © 2025 all rights</text>
+  
+  <!-- 사이드바 네비게이션 -->
+  <!-- 홈 (액티브) -->
+  <rect x="20" y="112" width="240" height="44" rx="8" fill="rgba(255, 221, 68, 0.2)"/>
+  <text x="48" y="135" font-family="Segoe UI, sans-serif" font-size="14" fill="#FFFFFF">🏠 홈</text>
+  
+  <!-- 내 일정 -->
+  <rect x="20" y="164" width="240" height="44" rx="8" fill="none"/>
+  <text x="48" y="187" font-family="Segoe UI, sans-serif" font-size="14" fill="#FFFFFF">📅 내 일정</text>
+  
+  <!-- 채팅 -->
+  <rect x="20" y="216" width="240" height="44" rx="8" fill="none"/>
+  <text x="48" y="239" font-family="Segoe UI, sans-serif" font-size="14" fill="#FFFFFF">💬 채팅</text>
+  
+  <!-- 문서함 -->
+  <rect x="20" y="268" width="240" height="44" rx="8" fill="none"/>
+  <text x="48" y="291" font-family="Segoe UI, sans-serif" font-size="14" fill="#FFFFFF">📁 문서함</text>
+  
+  <!-- 프로젝트 -->
+  <rect x="20" y="320" width="240" height="44" rx="8" fill="none"/>
+  <text x="48" y="343" font-family="Segoe UI, sans-serif" font-size="14" fill="#FFFFFF">📋 프로젝트</text>
+  <text x="208" y="343" font-family="Segoe UI, sans-serif" font-size="16" fill="#FFFFFF">▼</text>
+  
+  <!-- 사이드바 하단 스토리지 -->
+  <rect x="20" y="900" width="20" height="12" rx="6" fill="#FFDD44"/>
+  <text x="38" y="910" font-family="Segoe UI, sans-serif" font-size="12" fill="#FFFFFF">스토리지 사용량</text>
+  
+  <!-- 스토리지 바 -->
+  <rect x="20" y="940" width="240" height="6" rx="3" fill="rgba(255, 255, 255, 0.2)"/>
+  <rect x="20" y="940" width="115" height="6" rx="3" fill="#FFDD44"/>
+  <text x="20" y="960" font-family="Segoe UI, sans-serif" font-size="10" fill="#CCCCCC">4.8GB/10GB</text>
+  
+  <!-- 헤더 -->
+  <rect x="280" y="0" width="1640" height="83" fill="#F5F5F5"/>
+  
+  <!-- 검색창 -->
+  <rect x="475" y="20" width="970" height="42" rx="25" fill="#FFFFFF" stroke="#DDDDDD" stroke-width="1"/>
+  <text x="492" y="45" font-family="Arial, sans-serif" font-size="14" fill="#757575">검색</text>
+  
+  <!-- 검색 아이콘 -->
+  <circle cx="1420" cy="42" r="12" fill="#000000"/>
+  
+  <!-- 알림 아이콘 -->
+  <rect x="1487" y="18" width="39" height="38" rx="4" fill="#F5F5F5"/>
+  <circle cx="1505" cy="30" r="3" fill="#2A2828"/>
+  <circle cx="1520" cy="35" r="2" fill="#2A2828"/>
+  
+  <!-- 메인 컨텐츠 영역 -->
+  <rect x="280" y="83" width="1640" height="941" fill="#F5F5F5"/>
+  
+  <!-- 페이지 제목 -->
+  <text x="310" y="120" font-family="Segoe UI, sans-serif" font-size="28" font-weight="700" fill="#1C0F0F">오늘의 일정</text>
+  <text x="310" y="145" font-family="Segoe UI, sans-serif" font-size="16" fill="#666666">Today 2025.09.25</text>
+  
+  <!-- 프로젝트 일정 카드 1 -->
+  <rect x="51" y="162" width="544.68" height="274" rx="15" fill="url(#cardGradient)" filter="url(#cardShadow)"/>
+  <text x="68" y="200" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#1C0F0F">프로젝트 일정</text>
+  
+  <!-- 프로젝트 추가 버튼 -->
+  <rect x="455" y="186" width="98" height="26" rx="8" fill="url(#buttonGradient)"/>
+  <text x="503" y="202" font-family="Pretendard, sans-serif" font-size="10" fill="#FFFFFF" text-anchor="middle">+ 프로젝트 추가</text>
+  
+  <!-- 프로젝트 기간 타임라인 차트 -->
+  <!-- 시간축 -->
+  <line x1="80" y1="210" x2="480" y2="210" stroke="#DDDDDD" stroke-width="2"/>
+  <text x="80" y="205" font-family="Pretendard, sans-serif" font-size="10" fill="#666666">9월</text>
+  <text x="200" y="205" font-family="Pretendard, sans-serif" font-size="10" fill="#666666">10월</text>
+  <text x="320" y="205" font-family="Pretendard, sans-serif" font-size="10" fill="#666666">11월</text>
+  <text x="440" y="205" font-family="Pretendard, sans-serif" font-size="10" fill="#666666">12월</text>
+  
+  <!-- 현재 시점 표시 -->
+  <line x1="280" y1="200" x2="280" y2="370" stroke="#FF4444" stroke-width="2" stroke-dasharray="5,5"/>
+  <text x="285" y="195" font-family="Pretendard, sans-serif" font-size="10" fill="#FF4444">오늘</text>
+  
+  <!-- 한화시스템 프로젝트 (9월 1일 - 11월 15일) -->
+  <rect x="80" y="220" width="200" height="20" rx="4" fill="#E9ECEF"/>
+  <rect x="80" y="220" width="150" height="20" rx="4" fill="#28A745"/>
+  <text x="85" y="233" font-family="Pretendard, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">한화시스템 일정관리 웹서비스 MVP 개발</text>
+  <text x="85" y="250" font-family="Pretendard, sans-serif" font-size="9" fill="#666666">9/1 - 11/15</text>
+  <text x="290" y="233" font-family="Pretendard, sans-serif" font-size="12" font-weight="700" fill="#000000">75%</text>
+  
+  <!-- 인프런 프로젝트 (9월 15일 - 12월 30일) -->
+  <rect x="120" y="280" width="250" height="20" rx="4" fill="#E9ECEF"/>
+  <rect x="120" y="280" width="112" height="20" rx="4" fill="#FFC107"/>
+  <text x="125" y="293" font-family="Pretendard, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">인프런 강의 플랫폼 개발</text>
+  <text x="125" y="310" font-family="Pretendard, sans-serif" font-size="9" fill="#666666">9/15 - 12/30</text>
+  <text x="380" y="293" font-family="Pretendard, sans-serif" font-size="12" font-weight="700" fill="#000000">45%</text>
+  
+  <!-- React Native 프로젝트 (10월 1일 - 12월 15일) -->
+  <rect x="160" y="340" width="180" height="20" rx="4" fill="#E9ECEF"/>
+  <rect x="160" y="340" width="36" height="20" rx="4" fill="#17A2B8"/>
+  <text x="165" y="353" font-family="Pretendard, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">React Native 모바일 앱 개발</text>
+  <text x="165" y="370" font-family="Pretendard, sans-serif" font-size="9" fill="#666666">10/1 - 12/15</text>
+  <text x="350" y="353" font-family="Pretendard, sans-serif" font-size="12" font-weight="700" fill="#000000">20%</text>
+  
+  <!-- AI 챗봇 프로젝트 (11월 1일 - 1월 15일) -->
+  <rect x="240" y="400" width="200" height="20" rx="4" fill="#E9ECEF"/>
+  <rect x="240" y="400" width="10" height="20" rx="4" fill="#6F42C1"/>
+  <text x="245" y="413" font-family="Pretendard, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">AI 챗봇 서비스 구축</text>
+  <text x="245" y="430" font-family="Pretendard, sans-serif" font-size="9" fill="#666666">11/1 - 1/15</text>
+  <text x="450" y="413" font-family="Pretendard, sans-serif" font-size="12" font-weight="700" fill="#000000">5%</text>
+  
+  <!-- 현재 시점 표시 -->
+  <line x1="280" y1="200" x2="280" y2="450" stroke="#FF4444" stroke-width="2" stroke-dasharray="5,5"/>
+  <text x="285" y="195" font-family="Pretendard, sans-serif" font-size="10" fill="#FF4444">오늘</text>
+  
+  <!-- 개인 Task 카드 -->
+  <rect x="51" y="505" width="544.68" height="274" rx="15" fill="url(#cardGradient)" filter="url(#cardShadow)"/>
+  <text x="68" y="543" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#1C0F0F">개인 Task</text>
+  
+  <!-- To-Do 추가 버튼 -->
+  <rect x="455" y="523" width="98" height="26" rx="8" fill="url(#buttonGradient)"/>
+  <text x="503" y="539" font-family="Pretendard, sans-serif" font-size="10" fill="#FFFFFF" text-anchor="middle">+ To-Do 추가</text>
+  
+  <!-- Task 목록 -->
+  <rect x="80" y="560" width="400" height="35" rx="6" fill="#E3F2FD" stroke="#2196F3" stroke-width="1"/>
+  <circle cx="100" cy="577" r="6" fill="#2196F3"/>
+  <text x="120" y="582" font-family="Pretendard, sans-serif" font-size="14" fill="#000000">데이터베이스 설계 완료</text>
+  <text x="450" y="582" font-family="Pretendard, sans-serif" font-size="12" fill="#666666">오늘 14:00</text>
+  
+  <rect x="80" y="605" width="400" height="35" rx="6" fill="#F3E5F5" stroke="#9C27B0" stroke-width="1"/>
+  <circle cx="100" cy="622" r="6" fill="#9C27B0"/>
+  <text x="120" y="627" font-family="Pretendard, sans-serif" font-size="14" fill="#000000">API 문서 작성</text>
+  <text x="450" y="627" font-family="Pretendard, sans-serif" font-size="12" fill="#666666">내일 10:00</text>
+  
+  <rect x="80" y="650" width="400" height="35" rx="6" fill="#E8F5E8" stroke="#4CAF50" stroke-width="1"/>
+  <circle cx="100" cy="667" r="6" fill="#4CAF50"/>
+  <text x="120" y="672" font-family="Pretendard, sans-serif" font-size="14" fill="#000000">코드 리뷰 진행</text>
+  <text x="450" y="672" font-family="Pretendard, sans-serif" font-size="12" fill="#666666">금요일 16:00</text>
+  
+  <rect x="80" y="695" width="400" height="35" rx="6" fill="#FFF3E0" stroke="#FF9800" stroke-width="1"/>
+  <circle cx="100" cy="712" r="6" fill="#FF9800"/>
+  <text x="120" y="717" font-family="Pretendard, sans-serif" font-size="14" fill="#000000">테스트 케이스 작성</text>
+  <text x="450" y="717" font-family="Pretendard, sans-serif" font-size="12" fill="#666666">다음주 월요일</text>
+  
+  <!-- 개인 To-Do 카드 -->
+  <rect x="838" y="162" width="544.68" height="274" rx="15" fill="url(#cardGradient)" filter="url(#cardShadow)"/>
+  <text x="855" y="200" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#1C0F0F">개인 To-Do</text>
+  
+  <!-- Task 추가 버튼 -->
+  <rect x="1242" y="186" width="98" height="26" rx="8" fill="url(#buttonGradient)"/>
+  <text x="1291" y="202" font-family="Pretendard, sans-serif" font-size="10" fill="#FFFFFF" text-anchor="middle">+ Task 추가</text>
+  
+  <!-- To-Do 목록 -->
+  <rect x="870" y="220" width="400" height="35" rx="6" fill="#FFEBEE" stroke="#F44336" stroke-width="1"/>
+  <circle cx="890" cy="237" r="6" fill="#F44336"/>
+  <text x="910" y="242" font-family="Pretendard, sans-serif" font-size="14" fill="#000000">프로젝트 보고서 작성</text>
+  <text x="1240" y="242" font-family="Pretendard, sans-serif" font-size="12" fill="#666666">긴급</text>
+  
+  <rect x="870" y="265" width="400" height="35" rx="6" fill="#E1F5FE" stroke="#03A9F4" stroke-width="1"/>
+  <circle cx="890" cy="282" r="6" fill="#03A9F4"/>
+  <text x="910" y="287" font-family="Pretendard, sans-serif" font-size="14" fill="#000000">팀 미팅 준비</text>
+  <text x="1240" y="287" font-family="Pretendard, sans-serif" font-size="12" fill="#666666">중요</text>
+  
+  <rect x="870" y="310" width="400" height="35" rx="6" fill="#F1F8E9" stroke="#8BC34A" stroke-width="1"/>
+  <circle cx="890" cy="327" r="6" fill="#8BC34A"/>
+  <text x="910" y="332" font-family="Pretendard, sans-serif" font-size="14" fill="#000000">코드 리팩토링</text>
+  <text x="1240" y="332" font-family="Pretendard, sans-serif" font-size="12" fill="#666666">보통</text>
+  
+  <rect x="870" y="355" width="400" height="35" rx="6" fill="#FFF8E1" stroke="#FFC107" stroke-width="1"/>
+  <circle cx="890" cy="372" r="6" fill="#FFC107"/>
+  <text x="910" y="377" font-family="Pretendard, sans-serif" font-size="14" fill="#000000">문서 업데이트</text>
+  <text x="1240" y="377" font-family="Pretendard, sans-serif" font-size="12" fill="#666666">낮음</text>
+  
+  <!-- 마일스톤 카드 -->
+  <rect x="838" y="505" width="544.68" height="274" rx="15" fill="url(#cardGradient)" filter="url(#cardShadow)"/>
+  <text x="855" y="543" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#1C0F0F">마일스톤</text>
+  
+  <!-- 마일스톤 추가 버튼 -->
+  <rect x="1242" y="519" width="98" height="26" rx="8" fill="url(#buttonGradient)"/>
+  <text x="1291" y="535" font-family="Pretendard, sans-serif" font-size="10" fill="#FFFFFF" text-anchor="middle">+ 마일스톤 추가</text>
+  
+  <!-- 진행률 표시 -->
+  <text x="1080" y="570" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#1C0F0F">진행률</text>
+  
+  <!-- 원형 진행률 차트들 -->
+  <!-- 80% 차트 -->
+  <circle cx="1039" cy="650" r="62" fill="none" stroke="#2A2828" stroke-width="20"/>
+  <circle cx="1039" cy="650" r="62" fill="none" stroke="#FFE364" stroke-width="20" 
+          stroke-dasharray="389.5" stroke-dashoffset="77.9" stroke-linecap="round" transform="rotate(-90 1039 650)"/>
+  <text x="1039" y="655" font-family="Pretendard, sans-serif" font-size="14" font-weight="700" fill="#000000" text-anchor="middle">80%</text>
+  
+  <!-- 60% 차트 -->
+  <circle cx="952" cy="650" r="62" fill="none" stroke="#2A2828" stroke-width="20"/>
+  <circle cx="952" cy="650" r="62" fill="none" stroke="#FFE364" stroke-width="20" 
+          stroke-dasharray="389.5" stroke-dashoffset="155.8" stroke-linecap="round" transform="rotate(-90 952 650)"/>
+  <text x="952" y="655" font-family="Pretendard, sans-serif" font-size="14" font-weight="700" fill="#000000" text-anchor="middle">60%</text>
+  
+  <!-- 90% 차트 -->
+  <circle cx="1169" cy="650" r="62" fill="none" stroke="#2A2828" stroke-width="20"/>
+  <circle cx="1169" cy="650" r="62" fill="none" stroke="#FFE364" stroke-width="20" 
+          stroke-dasharray="389.5" stroke-dashoffset="38.95" stroke-linecap="round" transform="rotate(-90 1169 650)"/>
+  <text x="1169" y="655" font-family="Pretendard, sans-serif" font-size="14" font-weight="700" fill="#000000" text-anchor="middle">90%</text>
+  
+  <!-- 마일스톤 목록 -->
+  <rect x="870" y="580" width="400" height="30" rx="6" fill="#E8F5E8" stroke="#4CAF50" stroke-width="1"/>
+  <text x="890" y="600" font-family="Pretendard, sans-serif" font-size="14" fill="#000000">Phase 1: 기획 및 설계 완료</text>
+  <circle cx="1250" cy="595" r="4" fill="#4CAF50"/>
+  
+  <rect x="870" y="620" width="400" height="30" rx="6" fill="#FFF3E0" stroke="#FF9800" stroke-width="1"/>
+  <text x="890" y="640" font-family="Pretendard, sans-serif" font-size="14" fill="#000000">Phase 2: 개발 진행 중</text>
+  <circle cx="1250" cy="635" r="4" fill="#FF9800"/>
+  
+  <rect x="870" y="660" width="400" height="30" rx="6" fill="#F3E5F5" stroke="#9C27B0" stroke-width="1"/>
+  <text x="890" y="680" font-family="Pretendard, sans-serif" font-size="14" fill="#000000">Phase 3: 테스트 및 배포</text>
+  <circle cx="1250" cy="675" r="4" fill="#9C27B0"/>
+  
+  <!-- 채팅 카드 -->
+  <rect x="51" y="838" width="544.68" height="274" rx="15" fill="url(#cardGradient)" filter="url(#cardShadow)"/>
+  <text x="68" y="876" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#1C0F0F">채팅</text>
+  
+  <!-- 채팅방 추가 버튼 -->
+  <rect x="455" y="856" width="98" height="26" rx="8" fill="url(#buttonGradient)"/>
+  <text x="503" y="872" font-family="Pretendard, sans-serif" font-size="10" fill="#FFFFFF" text-anchor="middle">+ 채팅방 추가</text>
+  
+  <!-- 스톤별 채팅방 목록 -->
+  <!-- Ruby 스톤 채팅방 -->
+  <rect x="80" y="890" width="400" height="35" rx="6" fill="#FFEBEE" stroke="#F44336" stroke-width="1"/>
+  <circle cx="100" cy="907" r="6" fill="#F44336"/>
+  <text x="120" y="912" font-family="Pretendard, sans-serif" font-size="14" fill="#000000">💎 Ruby 스톤</text>
+  <text x="450" y="912" font-family="Pretendard, sans-serif" font-size="12" fill="#666666">활성</text>
+  
+  <!-- Sapphire 스톤 채팅방 -->
+  <rect x="80" y="935" width="400" height="35" rx="6" fill="#E3F2FD" stroke="#2196F3" stroke-width="1"/>
+  <circle cx="100" cy="952" r="6" fill="#2196F3"/>
+  <text x="120" y="957" font-family="Pretendard, sans-serif" font-size="14" fill="#000000">💙 Sapphire 스톤</text>
+  <text x="450" y="957" font-family="Pretendard, sans-serif" font-size="12" fill="#666666">활성</text>
+  
+  <!-- Emerald 스톤 채팅방 -->
+  <rect x="80" y="980" width="400" height="35" rx="6" fill="#E8F5E8" stroke="#4CAF50" stroke-width="1"/>
+  <circle cx="100" cy="997" r="6" fill="#4CAF50"/>
+  <text x="120" y="1002" font-family="Pretendard, sans-serif" font-size="14" fill="#000000">💚 Emerald 스톤</text>
+  <text x="450" y="1002" font-family="Pretendard, sans-serif" font-size="12" fill="#666666">활성</text>
+  
+  <!-- Diamond 스톤 채팅방 -->
+  <rect x="80" y="1025" width="400" height="35" rx="6" fill="#F3E5F5" stroke="#9C27B0" stroke-width="1"/>
+  <circle cx="100" cy="1042" r="6" fill="#9C27B0"/>
+  <text x="120" y="1047" font-family="Pretendard, sans-serif" font-size="14" fill="#000000">💜 Diamond 스톤</text>
+  <text x="450" y="1047" font-family="Pretendard, sans-serif" font-size="12" fill="#666666">활성</text>
+  
+  <!-- 장식 요소들 -->
+  <!-- 우측 상단 장식 -->
+  <circle cx="1800" cy="200" r="3" fill="#FFDD44" opacity="0.6"/>
+  <circle cx="1820" cy="180" r="2" fill="#2A2828" opacity="0.4"/>
+  <circle cx="1840" cy="220" r="2.5" fill="#FFDD44" opacity="0.5"/>
+  
+  <!-- 좌측 하단 장식 -->
+  <circle cx="400" cy="900" r="2" fill="#2A2828" opacity="0.3"/>
+  <circle cx="420" cy="920" r="1.5" fill="#FFDD44" opacity="0.4"/>
+  <circle cx="380" cy="940" r="1" fill="#2A2828" opacity="0.2"/>
+</svg>

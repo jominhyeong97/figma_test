@@ -1,0 +1,360 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-gray-200;
+  }
+  
+  body {
+    @apply bg-dark-900 text-white font-sans overflow-x-hidden;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    background: radial-gradient(ellipse at center, #1D436C 0%, #071929 50%, #021020 100%);
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white/10 backdrop-blur-md rounded-2xl shadow-2xl border border-white/20 p-6;
+  }
+  
+  .card-hover {
+    @apply transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 hover:bg-white/20;
+  }
+  
+  .btn-primary {
+    @apply bg-gradient-to-r from-secondary-500 to-secondary-600 text-white px-6 py-3 rounded-xl font-medium transition-all duration-300 hover:shadow-lg hover:shadow-secondary-500/25 hover:scale-105 focus:outline-none focus:ring-2 focus:ring-secondary-500 focus:ring-offset-2;
+  }
+  
+  .btn-secondary {
+    @apply bg-gradient-to-r from-primary-200 to-primary-300 text-dark-800 px-6 py-3 rounded-xl font-medium transition-all duration-300 hover:shadow-lg hover:shadow-primary-200/25 hover:scale-105 focus:outline-none focus:ring-2 focus:ring-primary-200 focus:ring-offset-2;
+  }
+  
+  .gradient-bg {
+    background: linear-gradient(135deg, #F4F1E9 0%, #80B0DA 50%, #1D436C 100%);
+  }
+  
+  .glass-effect {
+    @apply bg-white/10 backdrop-blur-md border border-white/20;
+  }
+  
+  .cosmic-bg {
+    background: radial-gradient(ellipse at center, #1D436C 0%, #071929 50%, #021020 100%);
+    position: relative;
+  }
+  
+  .cosmic-bg::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+      radial-gradient(2px 2px at 20px 30px, #80B0DA, transparent),
+      radial-gradient(2px 2px at 40px 70px, #D8AF6A, transparent),
+      radial-gradient(1px 1px at 90px 40px, #F4F1E9, transparent),
+      radial-gradient(1px 1px at 130px 80px, #80B0DA, transparent),
+      radial-gradient(2px 2px at 160px 30px, #D8AF6A, transparent);
+    background-repeat: repeat;
+    background-size: 200px 100px;
+    animation: twinkle 4s ease-in-out infinite alternate;
+  }
+  
+  .star-field {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+      radial-gradient(1px 1px at 20px 30px, #F4F1E9, transparent),
+      radial-gradient(1px 1px at 40px 70px, #80B0DA, transparent),
+      radial-gradient(1px 1px at 90px 40px, #D8AF6A, transparent),
+      radial-gradient(1px 1px at 130px 80px, #F4F1E9, transparent),
+      radial-gradient(1px 1px at 160px 30px, #80B0DA, transparent);
+    background-repeat: repeat;
+    background-size: 300px 200px;
+    animation: twinkle 6s ease-in-out infinite alternate;
+  }
+  
+  .orbit-ring {
+    position: absolute;
+    border: 2px solid rgba(128, 176, 218, 0.3);
+    border-radius: 50%;
+    animation: orbit 20s linear infinite;
+  }
+  
+  .orbit-ring:nth-child(2) {
+    animation-duration: 30s;
+    animation-direction: reverse;
+  }
+  
+  .orbit-ring:nth-child(3) {
+    animation-duration: 40s;
+  }
+  
+  .pulse-glow {
+    animation: pulse-glow 2s ease-in-out infinite alternate;
+  }
+  
+  .shimmer {
+    background: linear-gradient(45deg, transparent 30%, rgba(255,255,255,0.1) 50%, transparent 70%);
+    background-size: 200% 100%;
+    animation: shimmer 3s ease-in-out infinite;
+  }
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 1; }
+}
+
+@keyframes orbit {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes pulse-glow {
+  0% { 
+    box-shadow: 0 0 20px rgba(128, 176, 218, 0.3);
+  }
+  100% { 
+    box-shadow: 0 0 40px rgba(128, 176, 218, 0.6), 0 0 60px rgba(128, 176, 218, 0.3);
+  }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes fade-in {
+  0% { 
+    opacity: 0; 
+    transform: translateY(-10px);
+  }
+  100% { 
+    opacity: 1; 
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.3s ease-out;
+}
+
+/* Vue 컴포넌트 스타일 */
+.vue-schedule-wrapper {
+  position: relative;
+  min-height: 100vh;
+}
+
+.vue-schedule-container {
+  position: relative;
+  min-height: 100vh;
+}
+
+.vue-schedule-container .star-field {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.vue-schedule-container .star {
+  position: absolute;
+  background: #FDF5EB;
+  border-radius: 50%;
+  animation: twinkle 3s ease-in-out infinite;
+}
+
+.vue-schedule-container .project-tree-container {
+  position: relative;
+  height: 600px;
+  min-height: 600px;
+  padding: 2rem;
+  background: rgba(21, 15, 61, 0.3);
+  border-radius: 16px;
+  border: 1px solid rgba(95, 132, 236, 0.2);
+}
+
+.vue-schedule-container .tree-controls {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 100;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.vue-schedule-container .control-btn {
+  background: rgba(27, 28, 93, 0.8);
+  border: 1px solid rgba(95, 132, 236, 0.3);
+  color: #FDF5EB;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.vue-schedule-container .control-btn:hover {
+  background: rgba(95, 132, 236, 0.2);
+  border-color: #5F84EC;
+}
+
+.vue-schedule-container .project-tree {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.vue-schedule-container .tree-svg {
+  width: 100%;
+  height: 100%;
+}
+
+.vue-schedule-container .project-node {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.vue-schedule-container .project-node:hover {
+  transform: scale(1.1);
+}
+
+.vue-schedule-container .project-node.sun {
+  fill: #FDF5EB;
+  filter: drop-shadow(0 0 20px rgba(253, 245, 235, 0.8));
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+.vue-schedule-container .project-node.planet {
+  transition: all 0.3s ease;
+}
+
+.vue-schedule-container .project-node.planet:hover {
+  filter: drop-shadow(0 0 15px rgba(95, 132, 236, 0.8));
+}
+
+.vue-schedule-container .project-node.completed {
+  fill: #5F84EC;
+}
+
+.vue-schedule-container .project-node.in-progress {
+  fill: #AA8EB9;
+}
+
+.vue-schedule-container .project-node.delayed {
+  fill: #283E80;
+}
+
+.vue-schedule-container .project-line {
+  stroke: rgba(253, 245, 235, 0.3);
+  stroke-width: 2;
+  transition: all 0.3s ease;
+}
+
+.vue-schedule-container .project-line:hover {
+  stroke: #FDF5EB;
+  stroke-width: 3;
+  filter: drop-shadow(0 0 10px rgba(253, 245, 235, 0.5));
+}
+
+.vue-schedule-container .project-label {
+  fill: #FDF5EB;
+  font-size: 12px;
+  font-weight: 500;
+  text-anchor: middle;
+  pointer-events: none;
+  transition: all 0.3s ease;
+}
+
+.vue-schedule-container .project-node:hover + .project-label {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.vue-schedule-container .tooltip {
+  position: fixed;
+  background: rgba(27, 28, 93, 0.95);
+  color: #FDF5EB;
+  padding: 1rem;
+  border-radius: 12px;
+  font-size: 0.875rem;
+  pointer-events: none;
+  z-index: 1000;
+  border: 1px solid rgba(95, 132, 236, 0.3);
+  backdrop-filter: blur(10px);
+  max-width: 250px;
+}
+
+.vue-schedule-container .tooltip h4 {
+  margin-bottom: 0.5rem;
+  color: #5F84EC;
+  font-size: 1rem;
+}
+
+.vue-schedule-container .tooltip p {
+  margin-bottom: 0.5rem;
+  color: rgba(253, 245, 235, 0.8);
+  line-height: 1.4;
+}
+
+.vue-schedule-container .tooltip-status {
+  font-size: 0.75rem;
+  color: rgba(253, 245, 235, 0.6);
+}
+
+.vue-schedule-container .status-completed {
+  color: #5F84EC;
+}
+
+.vue-schedule-container .status-in-progress {
+  color: #AA8EB9;
+}
+
+.vue-schedule-container .status-delayed {
+  color: #283E80;
+}
+
+/* Moon 타입 스타일 */
+.vue-schedule-container .project-node.moon {
+  fill: #AA8EB9;
+  opacity: 0.8;
+}
+
+.vue-schedule-container .project-node.moon:hover {
+  opacity: 1;
+  filter: drop-shadow(0 0 10px rgba(170, 142, 185, 0.8));
+}
+
+/* 진행률 링 스타일 */
+.vue-schedule-container .progress-ring {
+  transition: all 0.3s ease;
+}
+
+/* 툴팁 추가 스타일 */
+.vue-schedule-container .tooltip-progress {
+  margin-top: 0.5rem;
+  font-size: 0.75rem;
+  color: rgba(253, 245, 235, 0.8);
+}
+
+.vue-schedule-container .tooltip-team {
+  margin-top: 0.5rem;
+  font-size: 0.75rem;
+  color: rgba(253, 245, 235, 0.6);
+}
+
+/* 진행률 텍스트 스타일 */
+.vue-schedule-container .progress-text {
+  pointer-events: none;
+  font-family: 'Inter', sans-serif;
+}

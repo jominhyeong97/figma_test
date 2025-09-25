@@ -1,0 +1,191 @@
+<svg width="1920" height="1024" viewBox="0 0 1920 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 배경 -->
+  <rect width="1920" height="1024" fill="#F5F5F5"/>
+  
+  <!-- 사이드바 -->
+  <rect x="0" y="0" width="280" height="1024" fill="#2A2828"/>
+  
+  <!-- Orbit 로고 -->
+  <rect x="20" y="21" width="20" height="20" fill="#FFE364" rx="4"/>
+  <text x="50" y="35" font-family="Pretendard" font-size="20" font-weight="800" fill="#FFFFFF">Orbit 워크스페이스</text>
+  <text x="244" y="35" font-family="Pretendard" font-size="16" fill="#FFFFFF">▼</text>
+  
+  <!-- Copyright -->
+  <text x="20" y="85" font-family="Pretendard" font-size="10" fill="#888888">copyright © 2025 all rights</text>
+  
+  <!-- 네비게이션 메뉴 -->
+  <!-- 홈 (활성화됨) -->
+  <rect x="20" y="112" width="240" height="44" fill="rgba(255, 227, 100, 0.2)" rx="8"/>
+  <circle cx="40" cy="134" r="8" fill="#FFFFFF" opacity="0.9"/>
+  <text x="60" y="140" font-family="Pretendard" font-size="16" font-weight="800" fill="#FFFFFF">홈</text>
+  
+  <!-- 내 일정 -->
+  <rect x="20" y="164" width="240" height="44" fill="none" rx="8"/>
+  <circle cx="40" cy="186" r="8" fill="#FFFFFF" opacity="0.9"/>
+  <text x="60" y="192" font-family="Pretendard" font-size="16" font-weight="800" fill="#FFFFFF">내 일정</text>
+  
+  <!-- 채팅 -->
+  <rect x="20" y="216" width="240" height="44" fill="none" rx="8"/>
+  <circle cx="40" cy="238" r="8" fill="#FFFFFF" opacity="0.9"/>
+  <text x="60" y="244" font-family="Pretendard" font-size="16" font-weight="800" fill="#FFFFFF">채팅</text>
+  
+  <!-- 문서함 -->
+  <rect x="20" y="268" width="240" height="44" fill="none" rx="8"/>
+  <circle cx="40" cy="290" r="8" fill="#FFFFFF" opacity="0.9"/>
+  <text x="60" y="296" font-family="Pretendard" font-size="16" font-weight="800" fill="#FFFFFF">문서함</text>
+  
+  <!-- 프로젝트 -->
+  <rect x="20" y="320" width="240" height="44" fill="none" rx="8"/>
+  <circle cx="40" cy="342" r="8" fill="#FFFFFF" opacity="0.9"/>
+  <text x="60" y="348" font-family="Pretendard" font-size="16" font-weight="800" fill="#FFFFFF">프로젝트</text>
+  <text x="208" y="348" font-family="Pretendard" font-size="16" fill="#FFFFFF">▼</text>
+  
+  <!-- 관리자 페이지 -->
+  <rect x="12" y="256" width="250" height="45" fill="#554C2E" rx="12"/>
+  <circle cx="30" cy="275" r="8" fill="#FFFFFF"/>
+  <text x="50" y="280" font-family="Pretendard" font-size="16" font-weight="800" fill="#FFFFFF">관리자 페이지</text>
+  
+  <!-- 스토리지 사용량 -->
+  <rect x="20" y="936" width="240" height="6" fill="rgba(255, 255, 255, 0.2)" rx="3"/>
+  <rect x="20" y="936" width="115" height="6" fill="#FFE364" rx="3"/>
+  <text x="20" y="950" font-family="Pretendard" font-size="10" fill="#CCCCCC">4.8GB/10GB</text>
+  
+  <!-- 헤더 -->
+  <rect x="280" y="0" width="1640" height="83" fill="#F5F5F5"/>
+  <line x1="280" y1="83" x2="1920" y2="83" stroke="#DDDDDD"/>
+  
+  <!-- 검색창 -->
+  <rect x="755" y="20" width="410" height="42" fill="#FFFFFF" stroke="#DDDDDD" rx="25"/>
+  <text x="775" y="45" font-family="Pretendard" font-size="14" fill="#757575">검색</text>
+  <text x="1145" y="45" font-family="Pretendard" font-size="16" fill="#888888">🔍</text>
+  
+  <!-- 알림 벨 -->
+  <circle cx="1507" cy="37" r="19" fill="#F5F5F5"/>
+  <path d="M1495 25 L1519 25 L1519 49 L1495 49 Z" fill="#2A2828"/>
+  <circle cx="1525" cy="35" r="3" fill="#2A2828"/>
+  
+  <!-- 메인 콘텐츠 영역 -->
+  <rect x="280" y="83" width="1640" height="941" fill="#F5F5F5"/>
+  
+  <!-- 페이지 제목 -->
+  <text x="320" y="130" font-family="Pretendard" font-size="28" font-weight="800" fill="#1C0F0F">사용자 그룹 생성</text>
+  <text x="320" y="160" font-family="Pretendard" font-size="16" fill="#666666">새로운 사용자 그룹을 생성하고 멤버를 추가하세요.</text>
+  
+  <!-- 메인 폼 컨테이너 -->
+  <rect x="320" y="200" width="1200" height="600" fill="#FFFFFF" stroke="#E9ECEF" rx="12"/>
+  
+  <!-- 그룹명 입력 섹션 -->
+  <text x="360" y="250" font-family="Pretendard" font-size="18" font-weight="700" fill="#1C0F0F">그룹 정보</text>
+  
+  <!-- 그룹명 입력 -->
+  <text x="360" y="290" font-family="Pretendard" font-size="14" font-weight="600" fill="#1C0F0F">그룹명</text>
+  <rect x="360" y="300" width="400" height="45" fill="#F5F5F5" stroke="#DDDDDD" rx="8"/>
+  <text x="375" y="325" font-family="Pretendard" font-size="14" fill="#757575">그룹명을 입력하세요</text>
+  
+  <!-- 멤버 선택 섹션 -->
+  <text x="360" y="370" font-family="Pretendard" font-size="18" font-weight="700" fill="#1C0F0F">멤버 선택</text>
+  
+  <!-- 사용자 검색 -->
+  <text x="360" y="410" font-family="Pretendard" font-size="14" font-weight="600" fill="#1C0F0F">사용자 검색</text>
+  <rect x="360" y="420" width="300" height="40" fill="#F5F5F5" stroke="#DDDDDD" rx="8"/>
+  <text x="375" y="445" font-family="Pretendard" font-size="14" fill="#757575">사용자 이름으로 검색</text>
+  <text x="640" y="445" font-family="Pretendard" font-size="16" fill="#888888">🔍</text>
+  
+  <!-- 사용자 목록 -->
+  <rect x="360" y="480" width="500" height="200" fill="#F8F9FA" stroke="#E9ECEF" rx="8"/>
+  <text x="375" y="505" font-family="Pretendard" font-size="14" font-weight="600" fill="#1C0F0F">사용자 목록</text>
+  
+  <!-- 사용자 1 -->
+  <rect x="375" y="520" width="470" height="35" fill="#FFFFFF" stroke="#E9ECEF" rx="6"/>
+  <circle cx="395" cy="537" r="12" fill="#FFE364"/>
+  <text x="420" y="542" font-family="Pretendard" font-size="14" font-weight="600" fill="#1C0F0F">김영관</text>
+  <text x="420" y="555" font-family="Pretendard" font-size="12" fill="#666666">kim@example.com</text>
+  <circle cx="820" cy="537" r="8" fill="#FFE364"/>
+  <text x="815" y="542" font-family="Pretendard" font-size="12" fill="#FFFFFF">+</text>
+  
+  <!-- 사용자 2 -->
+  <rect x="375" y="565" width="470" height="35" fill="#FFFFFF" stroke="#E9ECEF" rx="6"/>
+  <circle cx="395" cy="582" r="12" fill="#F4CE53"/>
+  <text x="420" y="587" font-family="Pretendard" font-size="14" font-weight="600" fill="#1C0F0F">조은성</text>
+  <text x="420" y="600" font-family="Pretendard" font-size="12" fill="#666666">cho@example.com</text>
+  <circle cx="820" cy="582" r="8" fill="#FFE364"/>
+  <text x="815" y="587" font-family="Pretendard" font-size="12" fill="#FFFFFF">+</text>
+  
+  <!-- 사용자 3 -->
+  <rect x="375" y="610" width="470" height="35" fill="#FFFFFF" stroke="#E9ECEF" rx="6"/>
+  <circle cx="395" cy="627" r="12" fill="#FFE364"/>
+  <text x="420" y="632" font-family="Pretendard" font-size="14" font-weight="600" fill="#1C0F0F">이민수</text>
+  <text x="420" y="645" font-family="Pretendard" font-size="12" fill="#666666">lee@example.com</text>
+  <circle cx="820" cy="627" r="8" fill="#FFE364"/>
+  <text x="815" y="632" font-family="Pretendard" font-size="12" fill="#FFFFFF">+</text>
+  
+  <!-- 사용자 4 -->
+  <rect x="375" y="655" width="470" height="35" fill="#FFFFFF" stroke="#E9ECEF" rx="6"/>
+  <circle cx="395" cy="672" r="12" fill="#F4CE53"/>
+  <text x="420" y="677" font-family="Pretendard" font-size="14" font-weight="600" fill="#1C0F0F">박지영</text>
+  <text x="420" y="690" font-family="Pretendard" font-size="12" fill="#666666">park@example.com</text>
+  <circle cx="820" cy="672" r="8" fill="#FFE364"/>
+  <text x="815" y="677" font-family="Pretendard" font-size="12" fill="#FFFFFF">+</text>
+  
+  <!-- 페이지네이션 -->
+  <rect x="375" y="700" width="470" height="40" fill="#F8F9FA" stroke="#E9ECEF" rx="6"/>
+  <text x="400" y="720" font-family="Pretendard" font-size="12" fill="#666666">← 이전</text>
+  <text x="500" y="720" font-family="Pretendard" font-size="12" fill="#1C0F0F">1</text>
+  <text x="520" y="720" font-family="Pretendard" font-size="12" fill="#666666">2</text>
+  <text x="540" y="720" font-family="Pretendard" font-size="12" fill="#666666">3</text>
+  <text x="560" y="720" font-family="Pretendard" font-size="12" fill="#666666">...</text>
+  <text x="580" y="720" font-family="Pretendard" font-size="12" fill="#666666">10</text>
+  <text x="800" y="720" font-family="Pretendard" font-size="12" fill="#666666">다음 →</text>
+  
+  <!-- 더보기 버튼 -->
+  <rect x="375" y="750" width="470" height="30" fill="#F5F5F5" stroke="#DDDDDD" rx="6"/>
+  <text x="560" y="770" font-family="Pretendard" font-size="14" font-weight="600" fill="#1C0F0F" text-anchor="middle">더보기</text>
+  
+  <!-- 선택된 멤버 섹션 -->
+  <text x="900" y="480" font-family="Pretendard" font-size="14" font-weight="600" fill="#1C0F0F">선택된 멤버</text>
+  <rect x="900" y="490" width="300" height="200" fill="#F8F9FA" stroke="#E9ECEF" rx="8"/>
+  
+  <!-- 선택된 멤버 1 -->
+  <rect x="915" y="510" width="270" height="35" fill="#FFFFFF" stroke="#E9ECEF" rx="6"/>
+  <circle cx="935" cy="527" r="12" fill="#FFE364"/>
+  <text x="960" y="532" font-family="Pretendard" font-size="14" font-weight="600" fill="#1C0F0F">이민수</text>
+  <text x="960" y="545" font-family="Pretendard" font-size="12" fill="#666666">lee@example.com</text>
+  <circle cx="1165" cy="527" r="8" fill="#FF6B6B"/>
+  <text x="1162" y="532" font-family="Pretendard" font-size="12" fill="#FFFFFF">✕</text>
+  
+  <!-- 선택된 멤버 2 -->
+  <rect x="915" y="555" width="270" height="35" fill="#FFFFFF" stroke="#E9ECEF" rx="6"/>
+  <circle cx="935" cy="572" r="12" fill="#F4CE53"/>
+  <text x="960" y="577" font-family="Pretendard" font-size="14" font-weight="600" fill="#1C0F0F">박지영</text>
+  <text x="960" y="590" font-family="Pretendard" font-size="12" fill="#666666">park@example.com</text>
+  <circle cx="1165" cy="572" r="8" fill="#FF6B6B"/>
+  <text x="1162" y="577" font-family="Pretendard" font-size="12" fill="#FFFFFF">✕</text>
+  
+  <!-- 선택된 멤버 3 -->
+  <rect x="915" y="600" width="270" height="35" fill="#FFFFFF" stroke="#E9ECEF" rx="6"/>
+  <circle cx="935" cy="617" r="12" fill="#FFE364"/>
+  <text x="960" y="622" font-family="Pretendard" font-size="14" font-weight="600" fill="#1C0F0F">최수진</text>
+  <text x="960" y="635" font-family="Pretendard" font-size="12" fill="#666666">choi@example.com</text>
+  <circle cx="1165" cy="617" r="8" fill="#FF6B6B"/>
+  <text x="1162" y="622" font-family="Pretendard" font-size="12" fill="#FFFFFF">✕</text>
+  
+  <!-- 선택된 멤버 4 -->
+  <rect x="915" y="645" width="270" height="35" fill="#FFFFFF" stroke="#E9ECEF" rx="6"/>
+  <circle cx="935" cy="662" r="12" fill="#F4CE53"/>
+  <text x="960" y="667" font-family="Pretendard" font-size="14" font-weight="600" fill="#1C0F0F">정현우</text>
+  <text x="960" y="680" font-family="Pretendard" font-size="12" fill="#666666">jung@example.com</text>
+  <circle cx="1165" cy="662" r="8" fill="#FF6B6B"/>
+  <text x="1162" y="667" font-family="Pretendard" font-size="12" fill="#FFFFFF">✕</text>
+  
+  <!-- 액션 버튼들 -->
+  <rect x="900" y="720" width="120" height="45" fill="#F5F5F5" stroke="#DDDDDD" rx="8"/>
+  <text x="960" y="750" font-family="Pretendard" font-size="14" font-weight="600" fill="#666666" text-anchor="middle">취소</text>
+  
+  <rect x="1040" y="720" width="120" height="45" fill="#FFE364" rx="8"/>
+  <text x="1100" y="750" font-family="Pretendard" font-size="14" font-weight="700" fill="#1C0F0F" text-anchor="middle">그룹 생성</text>
+  
+  <!-- 하단 안내 -->
+  <text x="360" y="850" font-family="Pretendard" font-size="12" fill="#999999">• 그룹 생성 후 멤버를 추가하거나 제거할 수 있습니다</text>
+  <text x="360" y="870" font-family="Pretendard" font-size="12" fill="#999999">• 그룹명은 2-50자 사이로 입력해주세요</text>
+  <text x="360" y="890" font-family="Pretendard" font-size="12" fill="#999999">• 최소 1명 이상의 멤버를 선택해야 합니다</text>
+</svg>
