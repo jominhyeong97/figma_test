@@ -106,58 +106,63 @@
   <text x="420" y="425" font-family="Pretendard" font-size="14" fill="#666666">hong@example.com</text>
   <text x="420" y="440" font-family="Pretendard" font-size="12" fill="#888888">마지막 활동: 2일 전</text>
   <rect x="1400" y="405" width="80" height="30" rx="6" fill="#FFDD44"/>
-  <text x="1420" y="423" font-family="Pretendard" font-size="14" font-weight="600" fill="#1C0F0F">초대하기</text>
+  <text x="1415" y="423" font-family="Pretendard" font-size="14" font-weight="600" fill="#1C0F0F">추가하기</text>
   
-  <!-- Invitation Settings -->
-  <text x="340" y="580" font-family="Pretendard" font-size="18" font-weight="700" fill="#1C0F0F">초대 설정</text>
+  <!-- Selected Users Section -->
+  <text x="340" y="580" font-family="Pretendard" font-size="18" font-weight="700" fill="#1C0F0F">선택한 사용자</text>
+  
+  <!-- Selected Users Container -->
+  <rect x="340" y="600" width="1208" height="200" rx="8" fill="#FAFAFA" stroke="#E0E0E0"/>
+  
+  <!-- Selected User 1 -->
+  <rect x="360" y="620" width="1128" height="50" rx="6" fill="#FFFFFF" stroke="#E0E0E0"/>
+  <circle cx="390" cy="645" r="18" fill="#E0E0E0"/>
+  <text x="390" y="650" font-family="Pretendard" font-size="12" fill="#666666">👤</text>
+  <text x="420" y="635" font-family="Pretendard" font-size="16" font-weight="600" fill="#1C0F0F">홍길동</text>
+  <text x="420" y="650" font-family="Pretendard" font-size="14" fill="#666666">hong@example.com</text>
+  <text x="420" y="665" font-family="Pretendard" font-size="12" fill="#888888">일반 사용자</text>
+  <rect x="1400" y="630" width="60" height="30" rx="4" fill="#FF6B6B"/>
+  <text x="1415" y="648" font-family="Pretendard" font-size="12" font-weight="600" fill="#FFFFFF">제거</text>
+  
+  <!-- Selected User 2 -->
+  <rect x="360" y="680" width="1128" height="50" rx="6" fill="#FFFFFF" stroke="#E0E0E0"/>
+  <circle cx="390" cy="705" r="18" fill="#E0E0E0"/>
+  <text x="390" y="710" font-family="Pretendard" font-size="12" fill="#666666">👤</text>
+  <text x="420" y="695" font-family="Pretendard" font-size="16" font-weight="600" fill="#1C0F0F">김영희</text>
+  <text x="420" y="710" font-family="Pretendard" font-size="14" fill="#666666">kim@example.com</text>
+  <text x="420" y="725" font-family="Pretendard" font-size="12" fill="#888888">관리자</text>
+  <rect x="1400" y="690" width="60" height="30" rx="4" fill="#FF6B6B"/>
+  <text x="1415" y="708" font-family="Pretendard" font-size="12" font-weight="600" fill="#FFFFFF">제거</text>
+  
+  <!-- Selected User 3 -->
+  <rect x="360" y="740" width="1128" height="50" rx="6" fill="#FFFFFF" stroke="#E0E0E0"/>
+  <circle cx="390" cy="765" r="18" fill="#E0E0E0"/>
+  <text x="390" y="770" font-family="Pretendard" font-size="12" fill="#666666">👤</text>
+  <text x="420" y="755" font-family="Pretendard" font-size="16" font-weight="600" fill="#1C0F0F">이철수</text>
+  <text x="420" y="770" font-family="Pretendard" font-size="14" fill="#666666">lee@example.com</text>
+  <text x="420" y="785" font-family="Pretendard" font-size="12" fill="#888888">일반 사용자</text>
+  <rect x="1400" y="750" width="60" height="30" rx="4" fill="#FF6B6B"/>
+  <text x="1415" y="768" font-family="Pretendard" font-size="12" font-weight="600" fill="#FFFFFF">제거</text>
+  
+  <!-- Role Selection for All -->
+  <text x="340" y="820" font-family="Pretendard" font-size="18" font-weight="700" fill="#1C0F0F">역할 설정</text>
   
   <!-- Role Selection -->
-  <text x="360" y="610" font-family="Pretendard" font-size="14" font-weight="600" fill="#1C0F0F">역할 선택</text>
-  <rect x="360" y="620" width="200" height="40" rx="6" fill="#FFFFFF" stroke="#DDDDDD"/>
-  <text x="380" y="642" font-family="Pretendard" font-size="14" fill="#1C0F0F">일반 사용자</text>
-  <text x="520" y="642" font-family="Pretendard" font-size="14" fill="#666666">▼</text>
+  <text x="360" y="850" font-family="Pretendard" font-size="14" font-weight="600" fill="#1C0F0F">모든 사용자에게 적용할 역할</text>
+  <rect x="360" y="860" width="200" height="40" rx="6" fill="#FFFFFF" stroke="#DDDDDD"/>
+  <text x="380" y="882" font-family="Pretendard" font-size="14" fill="#1C0F0F">일반 사용자</text>
+  <text x="520" y="882" font-family="Pretendard" font-size="14" fill="#666666">▼</text>
   
   <!-- Permission Groups -->
-  <text x="600" y="610" font-family="Pretendard" font-size="14" font-weight="600" fill="#1C0F0F">권한 그룹</text>
-  <rect x="600" y="620" width="200" height="40" rx="6" fill="#FFFFFF" stroke="#DDDDDD"/>
-  <text x="620" y="642" font-family="Pretendard" font-size="14" fill="#1C0F0F">기본 권한</text>
-  <text x="760" y="642" font-family="Pretendard" font-size="14" fill="#666666">▼</text>
-  
-  <!-- Invitation Message -->
-  <text x="360" y="690" font-family="Pretendard" font-size="14" font-weight="600" fill="#1C0F0F">초대 메시지 (선택사항)</text>
-  <rect x="360" y="700" width="800" height="80" rx="6" fill="#FFFFFF" stroke="#DDDDDD"/>
-  <text x="380" y="720" font-family="Pretendard" font-size="14" fill="#757575">안녕하세요! 워크스페이스에 초대합니다...</text>
+  <text x="600" y="850" font-family="Pretendard" font-size="14" font-weight="600" fill="#1C0F0F">권한 그룹</text>
+  <rect x="600" y="860" width="200" height="40" rx="6" fill="#FFFFFF" stroke="#DDDDDD"/>
+  <text x="620" y="882" font-family="Pretendard" font-size="14" fill="#1C0F0F">기본 권한</text>
+  <text x="760" y="882" font-family="Pretendard" font-size="14" fill="#666666">▼</text>
   
   <!-- Action Buttons -->
-  <rect x="1200" y="700" width="100" height="40" rx="6" fill="#E0E0E0"/>
-  <text x="1230" y="722" font-family="Pretendard" font-size="14" font-weight="600" fill="#666666">취소</text>
+  <rect x="1200" y="860" width="100" height="40" rx="6" fill="#E0E0E0"/>
+  <text x="1230" y="882" font-family="Pretendard" font-size="14" font-weight="600" fill="#666666">취소</text>
   
-  <rect x="1320" y="700" width="100" height="40" rx="6" fill="#FFDD44"/>
-  <text x="1350" y="722" font-family="Pretendard" font-size="14" font-weight="600" fill="#1C0F0F">초대 보내기</text>
-  
-  <!-- Recent Invitations -->
-  <text x="340" y="800" font-family="Pretendard" font-size="18" font-weight="700" fill="#1C0F0F">최근 초대</text>
-  
-  <!-- Invitation List -->
-  <rect x="340" y="820" width="1208" height="120" rx="8" fill="#FAFAFA" stroke="#E0E0E0"/>
-  
-  <!-- Invitation Item 1 -->
-  <rect x="360" y="840" width="1128" height="40" rx="4" fill="#FFFFFF" stroke="#E0E0E0"/>
-  <circle cx="390" cy="860" r="15" fill="#E0E0E0"/>
-  <text x="390" y="865" font-family="Pretendard" font-size="10" fill="#666666">👤</text>
-  <text x="415" y="850" font-family="Pretendard" font-size="14" font-weight="600" fill="#1C0F0F">김철수</text>
-  <text x="415" y="865" font-family="Pretendard" font-size="12" fill="#666666">kim@example.com</text>
-  <text x="600" y="850" font-family="Pretendard" font-size="12" fill="#888888">일반 사용자</text>
-  <text x="700" y="850" font-family="Pretendard" font-size="12" fill="#FF6B6B">대기중</text>
-  <text x="800" y="850" font-family="Pretendard" font-size="12" fill="#888888">2시간 전</text>
-  
-  <!-- Invitation Item 2 -->
-  <rect x="360" y="890" width="1128" height="40" rx="4" fill="#FFFFFF" stroke="#E0E0E0"/>
-  <circle cx="390" cy="910" r="15" fill="#E0E0E0"/>
-  <text x="390" y="915" font-family="Pretendard" font-size="10" fill="#666666">👤</text>
-  <text x="415" y="900" font-family="Pretendard" font-size="14" font-weight="600" fill="#1C0F0F">이영희</text>
-  <text x="415" y="915" font-family="Pretendard" font-size="12" fill="#666666">lee@example.com</text>
-  <text x="600" y="900" font-family="Pretendard" font-size="12" fill="#888888">관리자</text>
-  <text x="700" y="900" font-family="Pretendard" font-size="12" fill="#4CAF50">수락됨</text>
-  <text x="800" y="900" font-family="Pretendard" font-size="12" fill="#888888">1일 전</text>
+  <rect x="1320" y="860" width="100" height="40" rx="6" fill="#FFDD44"/>
+  <text x="1350" y="882" font-family="Pretendard" font-size="14" font-weight="600" fill="#1C0F0F">초대 보내기</text>
 </svg>
