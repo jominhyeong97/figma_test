@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1920" height="1024" viewBox="0 0 1920 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="sidebarGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2A2828;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a1a1a;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="cardGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f8f9fa;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="progressGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FFE364;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFD700;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="urgentGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF6B6B;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF5252;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="successGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4ECDC4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#44A08D;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="warningGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFA726;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF9800;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="infoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#42A5F5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2196F3;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Shadows -->
+    <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000000" flood-opacity="0.1"/>
+    </filter>
+    
+    <filter id="buttonShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#000000" flood-opacity="0.2"/>
+    </filter>
+    
+    <filter id="iconShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000000" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1920" height="1024" fill="#F8FAFC"/>
+  
+  <!-- Sidebar -->
+  <rect width="280" height="1024" fill="url(#sidebarGradient)"/>
+  
+  <!-- Orbit Workspace Logo -->
+  <rect x="20" y="21" width="20" height="20" rx="4" fill="#FFDD44"/>
+  <text x="50" y="33" font-family="Pretendard" font-size="16" font-weight="600" fill="#FFFFFF">Orbit 워크스페이스</text>
+  <text x="244" y="33" font-family="Pretendard" font-size="16" fill="#FFFFFF">▼</text>
+  
+  <!-- Copyright -->
+  <text x="20" y="83" font-family="Pretendard" font-size="10" fill="#888888">copyright © 2025 all rights</text>
+  
+  <!-- Navigation -->
+  <!-- Home (Active) -->
+  <rect x="20" y="112" width="240" height="44" rx="8" fill="rgba(255, 221, 68, 0.2)"/>
+  <text x="48" y="130" font-family="Pretendard" font-size="14" fill="#FFFFFF">🏠 홈</text>
+  
+  <!-- My Schedule -->
+  <rect x="20" y="164" width="240" height="44" rx="8"/>
+  <text x="48" y="182" font-family="Pretendard" font-size="14" fill="#FFFFFF">📅 내 일정</text>
+  
+  <!-- Chat -->
+  <rect x="20" y="216" width="240" height="44" rx="8"/>
+  <text x="48" y="234" font-family="Pretendard" font-size="14" fill="#FFFFFF">💬 채팅</text>
+  
+  <!-- Documents -->
+  <rect x="20" y="268" width="240" height="44" rx="8"/>
+  <text x="48" y="286" font-family="Pretendard" font-size="14" fill="#FFFFFF">📁 문서함</text>
+  
+  <!-- Projects -->
+  <rect x="20" y="320" width="240" height="44" rx="8"/>
+  <text x="48" y="338" font-family="Pretendard" font-size="14" fill="#FFFFFF">🚀 프로젝트</text>
+  <text x="208" y="338" font-family="Pretendard" font-size="16" fill="#FFFFFF">▼</text>
+  
+  <!-- Storage Usage -->
+  <rect x="20" y="456" width="12" height="12" rx="6" fill="#FFDD44"/>
+  <text x="38" y="465" font-family="Pretendard" font-size="12" fill="#FFFFFF">💾 스토리지 사용량</text>
+  
+  <!-- Storage Bar -->
+  <rect x="20" y="973" width="240" height="6" rx="3" fill="rgba(255, 255, 255, 0.2)"/>
+  <rect x="20" y="973" width="125" height="6" rx="3" fill="url(#progressGradient)"/>
+  <text x="20" y="983" font-family="Pretendard" font-size="10" fill="#CCCCCC">4.8GB/10GB</text>
+  
+  <!-- Header -->
+  <rect x="280" y="0" width="1640" height="83" fill="#FFFFFF"/>
+  
+  <!-- Search Bar -->
+  <rect x="475" y="20" width="970" height="42" rx="25" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" filter="url(#cardShadow)"/>
+  <text x="492" y="42" font-family="Pretendard" font-size="14" fill="#757575">🔍 검색</text>
+  
+  <!-- Navigation Arrows -->
+  <circle cx="37" cy="37" r="15" fill="#F1F5F9" filter="url(#iconShadow)"/>
+  <circle cx="89" cy="37" r="15" fill="#F1F5F9" filter="url(#iconShadow)"/>
+  
+  <!-- Bell Icon -->
+  <circle cx="1506" cy="37" r="19" fill="#F8FAFC" filter="url(#iconShadow)"/>
+  <text x="1506" y="42" font-family="Pretendard" font-size="16" text-anchor="middle" fill="#2A2828">🔔</text>
+  
+  <!-- Main Content Area -->
+  <rect x="280" y="83" width="1640" height="941" fill="#F8FAFC"/>
+  
+  <!-- Today's Schedule Section -->
+  <text x="310" y="64" font-family="Pretendard" font-size="28" font-weight="700" fill="#1C0F0F">📊 오늘의 일정</text>
+  <text x="310" y="96" font-family="Pretendard" font-size="16" fill="#666666">Today 2025.09.25</text>
+  
+  <!-- Project Progress Section -->
+  <rect x="321" y="120" width="545" height="300" rx="20" fill="url(#cardGradient)" filter="url(#cardShadow)"/>
+  <text x="339" y="150" font-family="Pretendard" font-size="20" font-weight="700" fill="#1C0F0F">📈 프로젝트 진행률</text>
+  
+  <!-- Add Project Button -->
+  <rect x="726" y="134" width="98" height="26" rx="13" fill="url(#infoGradient)" filter="url(#buttonShadow)"/>
+  <text x="760" y="150" font-family="Pretendard" font-size="10" fill="#FFFFFF">➕ 프로젝트 추가</text>
+  
+  <!-- Timeline -->
+  <rect x="339" y="170" width="400" height="200" fill="none"/>
+  
+  <!-- Timeline Months -->
+  <text x="339" y="190" font-family="Pretendard" font-size="10" fill="#666666">9월</text>
+  <text x="400" y="190" font-family="Pretendard" font-size="10" fill="#666666">10월</text>
+  <text x="461" y="190" font-family="Pretendard" font-size="10" fill="#666666">11월</text>
+  <text x="522" y="190" font-family="Pretendard" font-size="10" fill="#666666">12월</text>
+  
+  <!-- Today Line -->
+  <line x1="400" y1="200" x2="400" y2="360" stroke="#FF6B6B" stroke-width="3" stroke-dasharray="8,4"/>
+  <circle cx="400" cy="195" r="6" fill="#FF6B6B"/>
+  <text x="400" y="185" font-family="Pretendard" font-size="10" fill="#FF6B6B" text-anchor="middle">Today</text>
+  
+  <!-- Project 1: 한화시스템 -->
+  <rect x="339" y="210" width="120" height="30" rx="15" fill="#E3F2FD"/>
+  <rect x="339" y="210" width="90" height="30" rx="15" fill="url(#progressGradient)"/>
+  <text x="345" y="230" font-family="Pretendard" font-size="8" font-weight="700" fill="#2A2828">한화시스템 일정관리 웹서비스 MVP 개발</text>
+  <text x="345" y="240" font-family="Pretendard" font-size="8" fill="#666666">9/1 - 11/15</text>
+  <text x="400" y="230" font-family="Pretendard" font-size="8" font-weight="700" fill="#000000">75%</text>
+  
+  <!-- Project 2: 인프런 -->
+  <rect x="379" y="250" width="100" height="30" rx="15" fill="#E8F5E8"/>
+  <rect x="379" y="250" width="45" height="30" rx="15" fill="url(#successGradient)"/>
+  <text x="385" y="270" font-family="Pretendard" font-size="8" font-weight="700" fill="#2A2828">인프런 강의 플랫폼 개발</text>
+  <text x="385" y="280" font-family="Pretendard" font-size="8" fill="#666666">9/15 - 12/30</text>
+  <text x="430" y="270" font-family="Pretendard" font-size="8" font-weight="700" fill="#000000">45%</text>
+  
+  <!-- Project 3: React Native -->
+  <rect x="419" y="290" width="80" height="30" rx="15" fill="#FFF3E0"/>
+  <rect x="419" y="290" width="16" height="30" rx="15" fill="url(#warningGradient)"/>
+  <text x="425" y="310" font-family="Pretendard" font-size="8" font-weight="700" fill="#2A2828">React Native 모바일 앱 개발</text>
+  <text x="425" y="320" font-family="Pretendard" font-size="8" fill="#666666">10/1 - 12/15</text>
+  <text x="470" y="310" font-family="Pretendard" font-size="8" font-weight="700" fill="#000000">20%</text>
+  
+  <!-- Project 4: AI 챗봇 -->
+  <rect x="459" y="330" width="60" height="30" rx="15" fill="#F3E5F5"/>
+  <rect x="459" y="330" width="3" height="30" rx="15" fill="url(#urgentGradient)"/>
+  <text x="465" y="350" font-family="Pretendard" font-size="8" font-weight="700" fill="#2A2828">AI 챗봇 서비스 구축</text>
+  <text x="465" y="360" font-family="Pretendard" font-size="8" fill="#666666">11/1 - 1/15</text>
+  <text x="510" y="350" font-family="Pretendard" font-size="8" font-weight="700" fill="#000000">5%</text>
+  
+  <!-- Milestone Progress Section -->
+  <rect x="321" y="440" width="545" height="200" rx="20" fill="url(#cardGradient)" filter="url(#cardShadow)"/>
+  <text x="339" y="470" font-family="Pretendard" font-size="20" font-weight="700" fill="#1C0F0F">🎯 마일스톤 진행률</text>
+  
+  <!-- Add Milestone Button -->
+  <rect x="726" y="444" width="98" height="26" rx="13" fill="url(#infoGradient)" filter="url(#buttonShadow)"/>
+  <text x="760" y="460" font-family="Pretendard" font-size="10" fill="#FFFFFF">➕ 마일스톤 추가</text>
+  
+  <!-- Progress Circles -->
+  <!-- Circle 1: 60% -->
+  <circle cx="400" cy="550" r="50" fill="none" stroke="#E2E8F0" stroke-width="8"/>
+  <circle cx="400" cy="550" r="50" fill="none" stroke="url(#successGradient)" stroke-width="8" stroke-dasharray="188.4" stroke-dashoffset="75.36" transform="rotate(-90 400 550)"/>
+  <circle cx="400" cy="550" r="35" fill="#FFFFFF" filter="url(#cardShadow)"/>
+  <text x="400" y="555" font-family="Pretendard" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">60%</text>
+  
+  <!-- Circle 2: 80% (Main) -->
+  <circle cx="500" cy="550" r="60" fill="none" stroke="#E2E8F0" stroke-width="8"/>
+  <circle cx="500" cy="550" r="60" fill="none" stroke="url(#progressGradient)" stroke-width="8" stroke-dasharray="226.08" stroke-dashoffset="45.22" transform="rotate(-90 500 550)"/>
+  <circle cx="500" cy="550" r="45" fill="#FFFFFF" filter="url(#cardShadow)"/>
+  <text x="500" y="555" font-family="Pretendard" font-size="14" font-weight="700" text-anchor="middle" fill="#000000">80%</text>
+  
+  <!-- Circle 3: 80% -->
+  <circle cx="600" cy="550" r="50" fill="none" stroke="#E2E8F0" stroke-width="8"/>
+  <circle cx="600" cy="550" r="50" fill="none" stroke="url(#infoGradient)" stroke-width="8" stroke-dasharray="157" stroke-dashoffset="31.4" transform="rotate(-90 600 550)"/>
+  <circle cx="600" cy="550" r="35" fill="#FFFFFF" filter="url(#cardShadow)"/>
+  <text x="600" y="555" font-family="Pretendard" font-size="12" font-weight="700" text-anchor="middle" fill="#000000">80%</text>
+  
+  <!-- Arrow Indicators -->
+  <polygon points="350,520 360,530 350,540" fill="#2A2828" filter="url(#iconShadow)"/>
+  <polygon points="450,520 460,530 450,540" fill="#2A2828" filter="url(#iconShadow)"/>
+  <polygon points="550,520 560,530 550,540" fill="#2A2828" filter="url(#iconShadow)"/>
+  <polygon points="650,520 660,530 650,540" fill="#2A2828" filter="url(#iconShadow)"/>
+  
+  <!-- D-3일 남은 Task 섹션 -->
+  <rect x="900" y="120" width="400" height="400" rx="20" fill="url(#cardGradient)" filter="url(#cardShadow)"/>
+  <text x="920" y="150" font-family="Pretendard" font-size="20" font-weight="700" fill="#1C0F0F">⏰ D-3일 남은 Task</text>
+  
+  <!-- 통계 헤더 -->
+  <rect x="920" y="160" width="360" height="40" rx="15" fill="#F8FAFC"/>
+  <text x="930" y="175" font-family="Pretendard" font-size="14" font-weight="700" fill="#1C0F0F">📊 임박 일정 현황</text>
+  <text x="930" y="190" font-family="Pretendard" font-size="12" fill="#666666">3일 이내 마감: 5개 | 완료: 2개 | 진행중: 3개</text>
+  
+  <!-- 원형 차트 (완료율) -->
+  <g transform="translate(1000, 220)">
+    <!-- 배경 원 -->
+    <circle cx="0" cy="0" r="40" fill="none" stroke="#E2E8F0" stroke-width="8"/>
+    <!-- 진행 원 -->
+    <circle cx="0" cy="0" r="40" fill="none" stroke="url(#successGradient)" stroke-width="8" 
+            stroke-dasharray="251.2" stroke-dashoffset="100.48" transform="rotate(-90)"/>
+    <!-- 중앙 텍스트 -->
+    <text x="0" y="-5" font-family="Pretendard" font-size="12" font-weight="700" text-anchor="middle" fill="#1C0F0F">60%</text>
+    <text x="0" y="8" font-family="Pretendard" font-size="8" text-anchor="middle" fill="#666666">완료율</text>
+  </g>
+  
+  <!-- 막대 차트 (일정별 진행률) -->
+  <rect x="920" y="280" width="360" height="120" rx="10" fill="#F8FAFC"/>
+  <text x="930" y="295" font-family="Pretendard" font-size="12" font-weight="700" fill="#1C0F0F">📈 일정별 진행률</text>
+  
+  <!-- Task 1: 한화시스템 MVP -->
+  <rect x="930" y="305" width="200" height="15" rx="7" fill="#E2E8F0"/>
+  <rect x="930" y="305" width="160" height="15" rx="7" fill="url(#urgentGradient)"/>
+  <text x="940" y="315" font-family="Pretendard" font-size="9" fill="#FFFFFF">한화시스템 MVP 개발</text>
+  <text x="1140" y="315" font-family="Pretendard" font-size="9" font-weight="700" fill="#FF6B6B">D-1</text>
+  
+  <!-- Task 2: 인프런 리뷰 -->
+  <rect x="930" y="325" width="200" height="15" rx="7" fill="#E2E8F0"/>
+  <rect x="930" y="325" width="120" height="15" rx="7" fill="url(#infoGradient)"/>
+  <text x="940" y="335" font-family="Pretendard" font-size="9" fill="#FFFFFF">인프런 플랫폼 리뷰</text>
+  <text x="1140" y="335" font-family="Pretendard" font-size="9" font-weight="700" fill="#2196F3">D-2</text>
+  
+  <!-- Task 3: React Native 테스트 -->
+  <rect x="930" y="345" width="200" height="15" rx="7" fill="#E2E8F0"/>
+  <rect x="930" y="345" width="40" height="15" rx="7" fill="url(#warningGradient)"/>
+  <text x="940" y="355" font-family="Pretendard" font-size="9" fill="#FFFFFF">React Native 테스트</text>
+  <text x="1140" y="355" font-family="Pretendard" font-size="9" font-weight="700" fill="#FF9800">D-3</text>
+  
+  <!-- Task 4: AI 챗봇 설계 -->
+  <rect x="930" y="365" width="200" height="15" rx="7" fill="#E2E8F0"/>
+  <rect x="930" y="365" width="180" height="15" rx="7" fill="url(#successGradient)"/>
+  <text x="940" y="375" font-family="Pretendard" font-size="9" fill="#FFFFFF">AI 챗봇 서비스 설계</text>
+  <text x="1140" y="375" font-family="Pretendard" font-size="9" font-weight="700" fill="#4ECDC4">D-5</text>
+  
+  <!-- Task 5: 데이터베이스 최적화 -->
+  <rect x="930" y="385" width="200" height="15" rx="7" fill="#E2E8F0"/>
+  <rect x="930" y="385" width="100" height="15" rx="7" fill="url(#infoGradient)"/>
+  <text x="940" y="395" font-family="Pretendard" font-size="9" fill="#FFFFFF">데이터베이스 최적화</text>
+  <text x="1140" y="395" font-family="Pretendard" font-size="9" font-weight="700" fill="#2196F3">D-2</text>
+  
+  <!-- 우선순위 매트릭스 차트 -->
+  <rect x="920" y="410" width="360" height="110" rx="10" fill="#F8FAFC"/>
+  <text x="930" y="425" font-family="Pretendard" font-size="12" font-weight="700" fill="#1C0F0F">🎯 우선순위 매트릭스</text>
+  
+  <!-- 매트릭스 그리드 -->
+  <rect x="930" y="435" width="340" height="75" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="1100" y1="435" x2="1100" y2="510" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="930" y1="472" x2="1270" y2="472" stroke="#E2E8F0" stroke-width="1"/>
+  
+  <!-- 축 라벨 -->
+  <text x="1015" y="430" font-family="Pretendard" font-size="8" text-anchor="middle" fill="#666666">높음</text>
+  <text x="1015" y="520" font-family="Pretendard" font-size="8" text-anchor="middle" fill="#666666">낮음</text>
+  <text x="920" y="465" font-family="Pretendard" font-size="8" fill="#666666">긴급</text>
+  <text x="1250" y="465" font-family="Pretendard" font-size="8" fill="#666666">중요</text>
+  
+  <!-- 우선순위 포인트들 -->
+  <!-- 긴급+높음 -->
+  <circle cx="970" cy="450" r="6" fill="url(#urgentGradient)" filter="url(#iconShadow)"/>
+  <text x="970" y="440" font-family="Pretendard" font-size="7" text-anchor="middle" fill="#FF6B6B">MVP</text>
+  
+  <!-- 중요+높음 -->
+  <circle cx="1230" cy="450" r="6" fill="url(#infoGradient)" filter="url(#iconShadow)"/>
+  <text x="1230" y="440" font-family="Pretendard" font-size="7" text-anchor="middle" fill="#2196F3">리뷰</text>
+  
+  <!-- 긴급+낮음 -->
+  <circle cx="970" cy="485" r="6" fill="url(#warningGradient)" filter="url(#iconShadow)"/>
+  <text x="970" y="500" font-family="Pretendard" font-size="7" text-anchor="middle" fill="#FF9800">테스트</text>
+  
+  <!-- 중요+낮음 -->
+  <circle cx="1230" cy="485" r="6" fill="url(#successGradient)" filter="url(#iconShadow)"/>
+  <text x="1230" y="500" font-family="Pretendard" font-size="7" text-anchor="middle" fill="#4ECDC4">설계</text>
+  
+  <!-- Document Tree Structure Section -->
+  <rect x="321" y="660" width="545" height="300" rx="20" fill="url(#cardGradient)" filter="url(#cardShadow)"/>
+  <text x="339" y="690" font-family="Pretendard" font-size="20" font-weight="700" fill="#1C0F0F">📁 문서함 트리구조</text>
+  
+  <!-- Project Folders -->
+  <!-- Project 1 Folder -->
+  <rect x="339" y="710" width="20" height="15" rx="3" fill="url(#progressGradient)" filter="url(#iconShadow)"/>
+  <text x="370" y="722" font-family="Pretendard" font-size="12" fill="#000000">📁 한화시스템 일정관리 웹서비스</text>
+  
+  <!-- Sub-folders -->
+  <rect x="370" y="740" width="15" height="12" rx="2" fill="#E3F2FD" filter="url(#iconShadow)"/>
+  <text x="395" y="750" font-family="Pretendard" font-size="10" fill="#666666">📄 요구사항 문서</text>
+  
+  <rect x="370" y="760" width="15" height="12" rx="2" fill="#E8F5E8" filter="url(#iconShadow)"/>
+  <text x="395" y="770" font-family="Pretendard" font-size="10" fill="#666666">📄 설계 문서</text>
+  
+  <rect x="370" y="780" width="15" height="12" rx="2" fill="#FFF3E0" filter="url(#iconShadow)"/>
+  <text x="395" y="790" font-family="Pretendard" font-size="10" fill="#666666">📄 테스트 계획서</text>
+  
+  <!-- Project 2 Folder -->
+  <rect x="339" y="810" width="20" height="15" rx="3" fill="url(#successGradient)" filter="url(#iconShadow)"/>
+  <text x="370" y="822" font-family="Pretendard" font-size="12" fill="#000000">📁 인프런 강의 플랫폼</text>
+  
+  <!-- Sub-folders -->
+  <rect x="370" y="840" width="15" height="12" rx="2" fill="#F3E5F5" filter="url(#iconShadow)"/>
+  <text x="395" y="850" font-family="Pretendard" font-size="10" fill="#666666">📄 기획서</text>
+  
+  <rect x="370" y="860" width="15" height="12" rx="2" fill="#E1F5FE" filter="url(#iconShadow)"/>
+  <text x="395" y="870" font-family="Pretendard" font-size="10" fill="#666666">📄 UI/UX 디자인</text>
+  
+  <!-- Project 3 Folder -->
+  <rect x="339" y="890" width="20" height="15" rx="3" fill="url(#infoGradient)" filter="url(#iconShadow)"/>
+  <text x="370" y="902" font-family="Pretendard" font-size="12" fill="#000000">📁 React Native 모바일 앱</text>
+  
+  <!-- Sub-folders -->
+  <rect x="370" y="920" width="15" height="12" rx="2" fill="#E8F5E8" filter="url(#iconShadow)"/>
+  <text x="395" y="930" font-family="Pretendard" font-size="10" fill="#666666">📄 앱 설계서</text>
+  
+  <rect x="370" y="940" width="15" height="12" rx="2" fill="#FFF3E0" filter="url(#iconShadow)"/>
+  <text x="395" y="950" font-family="Pretendard" font-size="10" fill="#666666">📄 API 문서</text>
+  
+  <!-- Notification Section -->
+  <rect x="900" y="440" width="400" height="520" rx="20" fill="url(#cardGradient)" filter="url(#cardShadow)"/>
+  <text x="920" y="470" font-family="Pretendard" font-size="18" font-weight="700" fill="#1C0F0F">🔔 알림</text>
+  
+  <!-- Notification Items -->
+  <!-- Notification 1 -->
+  <circle cx="940" cy="500" r="4" fill="url(#urgentGradient)" filter="url(#iconShadow)"/>
+  <text x="950" y="505" font-family="Pretendard" font-size="10" fill="#000000">👤 조민형</text>
+  <text x="950" y="520" font-family="Pretendard" font-size="10" fill="#484646">어제 미팅자료 잘 정리해놓으세요~~</text>
+  <text x="1200" y="520" font-family="Pretendard" font-size="10" fill="#484646">15분 전</text>
+  <circle cx="1250" cy="500" r="6" fill="url(#urgentGradient)" filter="url(#iconShadow)"/>
+  <text x="1250" y="504" font-family="Pretendard" font-size="8" font-weight="700" text-anchor="middle" fill="#FFFFFF">8</text>
+  
+  <!-- Notification 2 -->
+  <circle cx="940" cy="550" r="4" fill="url(#infoGradient)" filter="url(#iconShadow)"/>
+  <text x="950" y="555" font-family="Pretendard" font-size="10" fill="#000000">👥 조민형 외 2명</text>
+  <text x="950" y="570" font-family="Pretendard" font-size="10" fill="#484646">어제 미팅자료 잘 정리해놓으세요~~</text>
+  <text x="1200" y="570" font-family="Pretendard" font-size="10" fill="#484646">어제</text>
+  
+  <!-- Notification 3 -->
+  <text x="950" y="620" font-family="Pretendard" font-size="10" fill="#000000">👥 김현지 외 4명</text>
+  <text x="950" y="635" font-family="Pretendard" font-size="10" fill="#484646">어제 미팅자료 잘 정리하시고 각자 맡은 업...</text>
+  <text x="1200" y="635" font-family="Pretendard" font-size="10" fill="#484646">2025-09-23</text>
+  
+  <!-- Context Menu -->
+  <rect x="1100" y="680" width="120" height="120" rx="8" fill="url(#cardGradient)" filter="url(#cardShadow)"/>
+  <polygon points="1120,680 1130,690 1110,690" fill="url(#cardGradient)"/>
+  <text x="1110" y="700" font-family="Pretendard" font-size="8" fill="#000000">📹 화상회의 하기</text>
+  <text x="1110" y="715" font-family="Pretendard" font-size="8" fill="#000000">🔔 알림 설정</text>
+  <text x="1110" y="730" font-family="Pretendard" font-size="8" fill="#000000">🚪 채팅방 나가기</text>
+  <text x="1110" y="745" font-family="Pretendard" font-size="8" fill="#000000">✏️ 채팅방 이름 수정</text>
+  <text x="1110" y="760" font-family="Pretendard" font-size="8" fill="#000000">✅ 읽음 처리 하기</text>
+  <text x="1110" y="775" font-family="Pretendard" font-size="8" fill="#000000">🔔 알림 설정</text>
+  <text x="1110" y="790" font-family="Pretendard" font-size="8" fill="#000000">🚪 채팅방 나가기</text>
+</svg>
